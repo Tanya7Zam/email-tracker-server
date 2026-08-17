@@ -1,0 +1,17 @@
+{
+  "name": "email-tracker-server",
+  "version": "1.0.0",
+  "description": "Minimal backend for tracking email opens via a tracking pixel",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
